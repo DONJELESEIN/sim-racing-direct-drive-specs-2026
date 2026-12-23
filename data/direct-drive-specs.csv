@@ -1,0 +1,7 @@
+id,name,peakNm,mountType,boltPattern,frontMountRequired,referenceEur
+moza-r5,"MOZA R5",5.5,bottom-m6,"4x M6 Bottom (78.4x40 mm)",false,319
+fanatec-csl-dd-8,"Fanatec CSL DD (8 Nm Boost)",8,bottom-m6-or-side,"3x M6 T-Nut / Side T-Slot",false,499
+moza-r9-v3,"MOZA R9 V3",9,bottom-m6-or-front,"4x M6 Bottom (66x78.4 mm)",false,399
+moza-r12,"MOZA R12",12,bottom-m6-or-front,"4x M6 Bottom (66x78.4 mm)",false,549
+fanatec-clubsport-dd-plus,"Fanatec ClubSport DD+",15,bottom-m6-or-side,"4x M6 T-Nut / Side Rails",false,999
+simucube-2-pro,"Simucube 2 Pro",25,front-m8-only,"4x M8 Front Mount (145 mm PCD)",true,1449

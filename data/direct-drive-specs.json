@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "2026.1",
+  "source": "https://simrigmath.com/",
+  "updatedAt": "2026-12-23",
+  "wheelbases": [
+    {
+      "id": "moza-r5",
+      "name": "MOZA R5",
+      "peakNm": 5.5,
+      "mountType": "bottom-m6",
+      "boltPattern": "4x M6 Bottom (78.4x40 mm)",
+      "frontMountRequired": false,
+      "referenceEur": 319
+    },
+    {
+      "id": "fanatec-csl-dd-8",
+      "name": "Fanatec CSL DD (8 Nm Boost)",
+      "peakNm": 8,
+      "mountType": "bottom-m6-or-side",
+      "boltPattern": "3x M6 T-Nut / Side T-Slot",
+      "frontMountRequired": false,
+      "referenceEur": 499
+    },
+    {
+      "id": "moza-r9-v3",
+      "name": "MOZA R9 V3",
+      "peakNm": 9,
+      "mountType": "bottom-m6-or-front",
+      "boltPattern": "4x M6 Bottom (66x78.4 mm)",
+      "frontMountRequired": false,
+      "referenceEur": 399
+    },
+    {
+      "id": "moza-r12",
+      "name": "MOZA R12",
+      "peakNm": 12,
+      "mountType": "bottom-m6-or-front",
+      "boltPattern": "4x M6 Bottom (66x78.4 mm)",
+      "frontMountRequired": false,
+      "referenceEur": 549
+    },
+    {
+      "id": "fanatec-clubsport-dd-plus",
+      "name": "Fanatec ClubSport DD+",
+      "peakNm": 15,
+      "mountType": "bottom-m6-or-side",
+      "boltPattern": "4x M6 T-Nut / Side Rails",
+      "frontMountRequired": false,
+      "referenceEur": 999
+    },
+    {
+      "id": "simucube-2-pro",
+      "name": "Simucube 2 Pro",
+      "peakNm": 25,
+      "mountType": "front-m8-only",
+      "boltPattern": "4x M8 Front Mount (145 mm PCD)",
+      "frontMountRequired": true,
+      "referenceEur": 1449
+    }
+  ]
+}
