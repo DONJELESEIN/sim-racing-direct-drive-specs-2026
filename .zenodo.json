@@ -1,0 +1,33 @@
+{
+  "title": "Sim Racing Direct-Drive Wheelbase & Mounting Reference Dataset (2026)",
+  "description": "CC0-1.0 open-data 2026 reference dataset of direct-drive sim racing wheelbases (peak torque in Nm, bolt mounting patterns, cockpit rigidity thresholds, and compatibility specs) in JSON and CSV. Companion dataset for SimRigMath (https://simrigmath.com/).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "creators": [
+    {
+      "name": "Zigha, Ibrahim"
+    }
+  ],
+  "keywords": [
+    "sim-racing",
+    "direct-drive",
+    "wheelbase",
+    "hardware-specs",
+    "open-data",
+    "dataset",
+    "cc0"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://simrigmath.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://simrigmath.com/llms.txt",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
